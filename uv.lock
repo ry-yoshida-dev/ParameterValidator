@@ -7,7 +7,7 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-12-19T11:37:43.018829Z"
+exclude-newer = "2026-12-21T00:15:22.088867Z"
 exclude-newer-span = "P7D"
 
 [[package]]
